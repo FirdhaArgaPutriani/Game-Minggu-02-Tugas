@@ -1,0 +1,688 @@
+Using pre-set license
+Built from '2020.3/staging' branch; Version is '2020.3.28f1 (f5400f52e03f) revision 16072719'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19042) 64bit CoreSingleLanguage' Language: 'en' Physical Memory: 3919 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2020.3.28f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+D:/afegrgzsyhyj/Minggu 2_Tugas
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+63594
+Successfully changed project path to: D:/afegrgzsyhyj/Minggu 2_Tugas
+D:/afegrgzsyhyj/Minggu 2_Tugas
+Using Asset Import Pipeline V2.
+Refreshing native plugins compatible for Editor in 154.73 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.28f1 (f5400f52e03f)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/afegrgzsyhyj/Minggu 2_Tugas/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 600 (ID=0x3185)
+    Vendor:   
+    VRAM:     1959 MB
+    Driver:   23.20.16.4936
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56992
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.28f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.008401 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 232.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.413 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2414ms)
+		BeginReloadAssembly (249ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (3ms)
+		EndReloadAssembly (1859ms)
+			LoadAssemblies (240ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (622ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (149ms)
+			SetupLoadedEditorAssemblies (654ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (11ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (233ms)
+				BeforeProcessingInitializeOnLoad (40ms)
+				ProcessInitializeOnLoadAttributes (222ms)
+				ProcessInitializeOnLoadMethodAttributes (146ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.021645 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 193.36 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 15.738 seconds
+Domain Reload Profiling:
+	ReloadAssembly (15740ms)
+		BeginReloadAssembly (495ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (15ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (46ms)
+		EndReloadAssembly (15059ms)
+			LoadAssemblies (7728ms)
+			RebuildTransferFunctionScriptingTraits (1ms)
+			SetupTypeCache (1539ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (200ms)
+			SetupLoadedEditorAssemblies (4965ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (16ms)
+				SetLoadedEditorAssemblies (35ms)
+				RefreshPlugins (194ms)
+				BeforeProcessingInitializeOnLoad (1010ms)
+				ProcessInitializeOnLoadAttributes (3454ms)
+				ProcessInitializeOnLoadMethodAttributes (223ms)
+				AfterProcessingInitializeOnLoad (33ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (21ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 2.71 seconds
+Refreshing native plugins compatible for Editor in 2.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2197 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.0 MB.
+System memory in use after: 96.0 MB.
+
+Unloading 34 unused Assets to reduce memory usage. Loaded Objects now: 2625.
+Total: 1005.449800 ms (FindLiveObjects: 0.726000 ms CreateObjectMapping: 0.144400 ms MarkObjects: 1003.725400 ms  DeleteObjects: 0.850100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  path: Assets/Button_Next.cs
+  artifactKey: Guid(9cc389f44ce2b29458c0b9ce9ff69ef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Button_Next.cs using Guid(9cc389f44ce2b29458c0b9ce9ff69ef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '38b3eeabf9e70c6931ecfd484157e4de') in 44.124349 seconds 
+  Import took 45.649427 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 1.555822 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 1.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  9.680 seconds
+Domain Reload Profiling:
+	ReloadAssembly (9713ms)
+		BeginReloadAssembly (3238ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (107ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (1ms)
+			CreateAndSetChildDomain (809ms)
+		EndReloadAssembly (6257ms)
+			LoadAssemblies (3916ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1362ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (124ms)
+			SetupLoadedEditorAssemblies (1846ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (21ms)
+				SetLoadedEditorAssemblies (2ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (714ms)
+				ProcessInitializeOnLoadAttributes (1003ms)
+				ProcessInitializeOnLoadMethodAttributes (80ms)
+				AfterProcessingInitializeOnLoad (24ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (22ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 4.72 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2192 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.0 MB.
+System memory in use after: 96.0 MB.
+
+Unloading 23 unused Assets to reduce memory usage. Loaded Objects now: 2627.
+Total: 172.052800 ms (FindLiveObjects: 1.707500 ms CreateObjectMapping: 0.170300 ms MarkObjects: 169.831900 ms  DeleteObjects: 0.339400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 754.316178 seconds.
+  path: Assets/Button_Next.cs
+  artifactKey: Guid(9cc389f44ce2b29458c0b9ce9ff69ef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Button_Next.cs using Guid(9cc389f44ce2b29458c0b9ce9ff69ef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ffd17d4f84102f11ef7e1bd172fb1089') in 0.191973 seconds 
+  Import took 0.970493 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 183.714392 seconds.
+  path: Assets/Page2.unity
+  artifactKey: Guid(ff54b3178b29e9e40909bf5c3501c59d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Page2.unity using Guid(ff54b3178b29e9e40909bf5c3501c59d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0123f6952413e0ec12c3ffa121cf626a') in 0.695166 seconds 
+  Import took 1.677795 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000745 seconds.
+  path: Assets/Page1.unity
+  artifactKey: Guid(8623d17c446c25f429d58c79da024cf3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Page1.unity using Guid(8623d17c446c25f429d58c79da024cf3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cb9fd908892f5cbed25ce2bb431ff12') in 0.338412 seconds 
+  Import took 0.465132 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 374.418512 seconds.
+  path: Assets/slider_umur.cs
+  artifactKey: Guid(5f206655f663f7b48a76a3233086c1f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/slider_umur.cs using Guid(5f206655f663f7b48a76a3233086c1f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '490c3d5567c440af75d477b62076a4ef') in 0.206037 seconds 
+  Import took 0.332210 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.371339 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 1.74 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  4.607 seconds
+Domain Reload Profiling:
+	ReloadAssembly (4729ms)
+		BeginReloadAssembly (1161ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (99ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (498ms)
+		EndReloadAssembly (3223ms)
+			LoadAssemblies (627ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1105ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (122ms)
+			SetupLoadedEditorAssemblies (1272ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (19ms)
+				SetLoadedEditorAssemblies (3ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (240ms)
+				ProcessInitializeOnLoadAttributes (953ms)
+				ProcessInitializeOnLoadMethodAttributes (31ms)
+				AfterProcessingInitializeOnLoad (23ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (24ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 2.66 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2193 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.1 MB.
+System memory in use after: 96.0 MB.
+
+Unloading 23 unused Assets to reduce memory usage. Loaded Objects now: 2630.
+Total: 12.236200 ms (FindLiveObjects: 0.676300 ms CreateObjectMapping: 0.192600 ms MarkObjects: 10.890600 ms  DeleteObjects: 0.474000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.980874 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 26.941 seconds
+Domain Reload Profiling:
+	ReloadAssembly (27022ms)
+		BeginReloadAssembly (3419ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (362ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (2ms)
+			CreateAndSetChildDomain (1023ms)
+		EndReloadAssembly (23339ms)
+			LoadAssemblies (14355ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (3772ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (727ms)
+			SetupLoadedEditorAssemblies (3983ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (93ms)
+				SetLoadedEditorAssemblies (2ms)
+				RefreshPlugins (3ms)
+				BeforeProcessingInitializeOnLoad (1084ms)
+				ProcessInitializeOnLoadAttributes (2532ms)
+				ProcessInitializeOnLoadMethodAttributes (226ms)
+				AfterProcessingInitializeOnLoad (44ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (41ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 12.08 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2193 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.1 MB.
+System memory in use after: 96.1 MB.
+
+Unloading 23 unused Assets to reduce memory usage. Loaded Objects now: 2632.
+Total: 280.604100 ms (FindLiveObjects: 31.931700 ms CreateObjectMapping: 0.472800 ms MarkObjects: 246.901700 ms  DeleteObjects: 1.292400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 864.389684 seconds.
+  path: Assets/slider_umur.cs
+  artifactKey: Guid(5f206655f663f7b48a76a3233086c1f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/slider_umur.cs using Guid(5f206655f663f7b48a76a3233086c1f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45d99bbe33cce2b8b3a426fd8c2de9db') in 0.173037 seconds 
+  Import took 0.532152 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 349.548963 seconds.
+  path: Assets/Page2.unity
+  artifactKey: Guid(ff54b3178b29e9e40909bf5c3501c59d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Page2.unity using Guid(ff54b3178b29e9e40909bf5c3501c59d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd3160f08757bdc615d040912dfccf040') in 0.390287 seconds 
+  Import took 0.572871 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.960659 seconds.
+  path: Assets/Page3.unity
+  artifactKey: Guid(674cffb3141456c408bb3565211469a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Page3.unity using Guid(674cffb3141456c408bb3565211469a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd212ac35bba1e6e810e311fc5e144ed2') in 0.671835 seconds 
+  Import took 0.711527 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 384.310773 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95df672b4aaba54310d34c83eef51bb8') in 0.756664 seconds 
+  Import took 0.989592 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 332.821378 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be57f12fd497bdd848905e06fdcee2fd') in 0.333579 seconds 
+  Import took 0.569529 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.553100 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 4.48 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 10.363 seconds
+Domain Reload Profiling:
+	ReloadAssembly (10373ms)
+		BeginReloadAssembly (2874ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (87ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (673ms)
+		EndReloadAssembly (7266ms)
+			LoadAssemblies (4139ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (2042ms)
+			ReleaseScriptCaches (7ms)
+			RebuildScriptCaches (192ms)
+			SetupLoadedEditorAssemblies (2019ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (43ms)
+				SetLoadedEditorAssemblies (23ms)
+				RefreshPlugins (5ms)
+				BeforeProcessingInitializeOnLoad (342ms)
+				ProcessInitializeOnLoadAttributes (1459ms)
+				ProcessInitializeOnLoadMethodAttributes (112ms)
+				AfterProcessingInitializeOnLoad (35ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (27ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 6.89 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2194 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.2 MB.
+System memory in use after: 96.1 MB.
+
+Unloading 24 unused Assets to reduce memory usage. Loaded Objects now: 2635.
+Total: 177.324800 ms (FindLiveObjects: 1.643800 ms CreateObjectMapping: 0.131000 ms MarkObjects: 161.041300 ms  DeleteObjects: 14.503700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 580.952957 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a2e0b446e71e86f131f34e60b68809b1') in 1.883494 seconds 
+  Import took 2.634605 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1602.767149 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37ea697fc9aa173fdc3e4fb9b4b1cf1f') in 0.594323 seconds 
+  Import took 1.326368 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 61.164673 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5c208299671dcf723fb8fcf64b5cde6') in 0.078914 seconds 
+  Import took 0.295911 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 152.713944 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b66d7f168a3742c4fa25295d375da14') in 0.044999 seconds 
+  Import took 0.251953 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 345.892733 seconds.
+  path: Assets/UIToggleBG.png
+  artifactKey: Guid(18021f188916f464ab7d6ca77feee8ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UIToggleBG.png using Guid(18021f188916f464ab7d6ca77feee8ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4a13e7cff87fb9e6a58bd80494d2fec') in 18.544102 seconds 
+  Import took 18.758946 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.066157 seconds.
+  path: Assets/UIToggleButton.png
+  artifactKey: Guid(d6a07f4b93780404691d029ef512a8cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UIToggleButton.png using Guid(d6a07f4b93780404691d029ef512a8cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '05384dcc7b7480eeab8d208fefc4bed6') in 0.554257 seconds 
+  Import took 0.806064 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 176.644152 seconds.
+  path: Assets/UISliderHandle.png
+  artifactKey: Guid(4b4c4facfd85e974ca526b06eb82aa59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UISliderHandle.png using Guid(4b4c4facfd85e974ca526b06eb82aa59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '03a53632506ba1b48d4f2b543e777d6c') in 0.315194 seconds 
+  Import took 0.454748 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1107.837448 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be08749f0a4a619547febff9958ba23e') in 0.250621 seconds 
+  Import took 0.928025 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.203560 seconds.
+  path: Assets/ToggleUI.cs
+  artifactKey: Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ToggleUI.cs using Guid(98d338e06f655d84189b6082e34593e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5670cfe3a49d7f0bb486dee613b80e0') in 0.454206 seconds 
+  Import took 0.682724 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 33.426147 seconds.
+  path: Assets/Toggle.cs
+  artifactKey: Guid(45bb6626593486847bb52f6800728c77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Toggle.cs using Guid(45bb6626593486847bb52f6800728c77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cdeb199ec4aecb1a3b5df628fdb40a41') in 0.038645 seconds 
+  Import took 0.146889 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.202437 seconds.
+  path: Assets
+  artifactKey: Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '42d402b061de3733987d63b9cc3b64de') in 0.212581 seconds 
+  Import took 0.407083 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.291207 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 61.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 26.002 seconds
+Domain Reload Profiling:
+	ReloadAssembly (26211ms)
+		BeginReloadAssembly (10262ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (1095ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (22ms)
+			CreateAndSetChildDomain (6072ms)
+		EndReloadAssembly (14121ms)
+			LoadAssemblies (5725ms)
+			RebuildTransferFunctionScriptingTraits (10ms)
+			SetupTypeCache (5726ms)
+			ReleaseScriptCaches (4ms)
+			RebuildScriptCaches (361ms)
+			SetupLoadedEditorAssemblies (3081ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (25ms)
+				SetLoadedEditorAssemblies (210ms)
+				RefreshPlugins (61ms)
+				BeforeProcessingInitializeOnLoad (752ms)
+				ProcessInitializeOnLoadAttributes (1858ms)
+				ProcessInitializeOnLoadMethodAttributes (141ms)
+				AfterProcessingInitializeOnLoad (32ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (42ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 1.79 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2194 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 99.1 MB.
+System memory in use after: 99.1 MB.
+
+Unloading 23 unused Assets to reduce memory usage. Loaded Objects now: 2643.
+Total: 59.562400 ms (FindLiveObjects: 0.711600 ms CreateObjectMapping: 0.141200 ms MarkObjects: 50.663500 ms  DeleteObjects: 8.041500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 259.783148 seconds.
+  path: Assets/Page3.unity
+  artifactKey: Guid(674cffb3141456c408bb3565211469a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Page3.unity using Guid(674cffb3141456c408bb3565211469a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9c1cd8862bcf1de062def12db08f004') in 0.186718 seconds 
+  Import took 0.255226 seconds .
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 332.56 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.2 MB.
+System memory in use after: 56.2 MB.
+
+Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 2643.
+Total: 147.412000 ms (FindLiveObjects: 5.021800 ms CreateObjectMapping: 0.781400 ms MarkObjects: 106.963600 ms  DeleteObjects: 34.626200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 12.40 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.2 MB.
+System memory in use after: 56.2 MB.
+
+Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 2643.
+Total: 10.063800 ms (FindLiveObjects: 0.634700 ms CreateObjectMapping: 0.136600 ms MarkObjects: 8.683300 ms  DeleteObjects: 0.606900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 18.41 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.2 MB.
+System memory in use after: 56.2 MB.
+
+Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 2643.
+Total: 8.517800 ms (FindLiveObjects: 0.522900 ms CreateObjectMapping: 0.126400 ms MarkObjects: 7.477700 ms  DeleteObjects: 0.388200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 8.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.2 MB.
+System memory in use after: 56.2 MB.
+
+Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 2643.
+Total: 8.618200 ms (FindLiveObjects: 0.519300 ms CreateObjectMapping: 0.129300 ms MarkObjects: 7.486600 ms  DeleteObjects: 0.480400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
